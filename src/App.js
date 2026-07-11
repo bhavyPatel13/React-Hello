@@ -1,6 +1,7 @@
 import logo from './logo.svg';
 import './App.css';
 import { Header } from './Compo/Header';
+import { Footer } from './Compo/Footer';
 
 function App() {
   return (
@@ -18,6 +19,8 @@ function App() {
           rel="noopener noreferrer"
         >
           Learn React
+          <Footer />
+          
         </a>
       </header>
     </div>
